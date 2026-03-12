@@ -31,7 +31,7 @@ def carregar_cataleg():
                 if match_nom and match_params:
                     id_song = int(match_nom.group(1))
                     nom_complet = match_nom.group(2).strip()
-                    artwork = match_art.group(1) if match_art else "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&h=400&fit=crop"
+                    artwork = match_art.group(1) if (match_art and match_art.group(1)) else "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&h=400&fit=crop"
                     
                     cataleg.append({
                         "id": id_song,
@@ -41,16 +41,18 @@ def carregar_cataleg():
                         "url": match_url.group(1) if match_url else None,
                         "art": artwork
                     })
-        return cataleg[::-1]
+        return sorted(cataleg, key=lambda x: x['id'], reverse=True)
     except Exception as e:
         print(f"Error llegint catàleg: {e}")
         return []
 
 def guarda_cataleg(c_list):
     try:
+        # Sort by ID to maintain order
+        c_list.sort(key=lambda x: x['id'])
         with open(RUTA_TXT, "w", encoding="utf-8") as f:
             f.write("=" * 30 + " CATÀLEG " + "=" * 30 + "\n\n")
-            for c in sorted(c_list, key=lambda x: x['id']):
+            for c in c_list:
                 f.write(f"[{c['id']:3}] {c['nom']}\n")
                 f.write(f"      Freq: {c['freq']} | Amp: {c['amp']}\n")
                 if c.get("url"): f.write(f"      URL: {c['url']}\n")
@@ -66,6 +68,47 @@ def index():
 @app.route('/api/songs')
 def get_songs():
     return jsonify(carregar_cataleg())
+
+@app.route('/api/lyrics')
+def get_lyrics():
+    artist = request.args.get('artist')
+    title = request.args.get('title')
+    if not artist or not title:
+        return jsonify({"lyrics": "Falten paràmetres (artist, title)"}), 400
+    
+    try:
+        url = f"https://api.lyrics.ovh/v1/{artist}/{title}"
+        res = requests.get(url, timeout=5).json()
+        return jsonify({"lyrics": res.get("lyrics", "No s'han trobat lletres per aquesta cançó.")})
+    except Exception as e:
+        return jsonify({"lyrics": "Error connectant amb el servidor de lletres."})
+
+@app.route('/api/add_song', methods=['POST'])
+def add_song_manual():
+    data = request.get_json()
+    nom = data.get('nom')
+    artist = data.get('artist')
+    url = data.get('url')
+    art = data.get('art')
+    
+    if not nom or not artist:
+        return jsonify({"status": "error", "message": "Nom i artista obligatoris"}), 400
+    
+    cataleg = carregar_cataleg()
+    proper_idx = max([c['id'] for c in cataleg]) + 1 if cataleg else 1
+    
+    nova = {
+        "id": proper_idx,
+        "nom": f"{nom} - {artist}",
+        "freq": round(random.uniform(0.6, 1.6), 2),
+        "amp": random.randint(20, 40),
+        "url": url,
+        "art": art if art else "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&h=400&fit=crop"
+    }
+    
+    cataleg.append(nova)
+    guarda_cataleg(cataleg)
+    return jsonify({"status": "ok", "song": nova})
 
 @app.route('/api/search', methods=['POST'])
 def search_songs():

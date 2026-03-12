@@ -2,8 +2,8 @@
 
 [  1] L'Empordà - Sopa de Cabra
       Freq: 0.5 | Amp: 12
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video118/v4/b6/01/8d/b6018de8-e7a7-acd0-0454-f3fad16a2513/mzvf_6438603725842592021.640x350.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video3/v4/b8/d6/b0/b8d6b05a-0615-0483-b1af-d06a57463cc5/Tortilla_Soup_2001_SAMGoldFilms.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/fb/99/07fb99e2-2ca2-66cc-4f90-9099eb599d3c/mzaf_4793182067329483882.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/2c/70/272c70f2-0b71-9a22-0d87-ece0e1221a11/8436000985672_Cover.jpg/400x400bb.jpg
 ---------------------------------------------
 [  2] Coti x Coti - The Tyets
       Freq: 1.1 | Amp: 15
@@ -17,33 +17,33 @@
 ---------------------------------------------
 [  4] Tobogan - Zoo
       Freq: 1.5 | Amp: 20
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5e/4e/fa/5e4efaaf-961d-788f-7717-f4b0de288e96/mza_3260307367775625757.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/c6/79/24c67988-4261-4324-6835-e8f48427a9cd/mzaf_12541373588851164503.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/35/7e/ab/357eab8a-5cbc-9149-f2e6-abb5f4c76454/8445162312523.jpg/400x400bb.jpg
 ---------------------------------------------
 [  5] Escriurem - Miki Núñez
       Freq: 0.4 | Amp: 12
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/e4/d9/c2/e4d9c25f-ffb2-cdca-1d86-afd23740b4ed/mza_5340279600751901918.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/35/81/3735811d-127c-8443-ef99-5996de974221/mzaf_13468876867652013294.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/05/83/1b/05831b40-f4c9-42cc-8aa8-e05e85f88c87/19UMGIM62527.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [  6] La gent que estimo - Oques Grasses
       Freq: 0.6 | Amp: 14
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/cb/95/7a/cb957a6e-5f62-3c40-5bf1-00c3d9eb3ba2/mza_11350740146446526907.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/9a/d4/a6/9ad4a6e4-4653-9fe4-448f-9f0cd7e0b313/mzaf_8350686581001220427.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/19/3e/a3/193ea318-70bb-89f7-a18a-0055a389cb9f/190296733628.jpg/400x400bb.jpg
 ---------------------------------------------
 [  7] Jean-Luc - Els Amics de les Arts
       Freq: 0.8 | Amp: 11
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/f9/d1/5f/f9d15fa3-7cf2-110e-647d-c7966f292cff/mza_3972999760339797846.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/61/f3/7261f3e4-4461-6668-92a3-971f909fa417/mzaf_4984178220784529836.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/2d/69/542d6977-46e9-ff54-a02d-9b356ef6b5b8/8447352705412.jpg/400x400bb.jpg
 ---------------------------------------------
 [  8] Volcans - Buhos
       Freq: 1.3 | Amp: 18
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video124/v4/cc/6b/cd/cc6bcd83-604b-f7f5-b2f7-ec287ca5a3d4/mzvf_8497312018763721485.640x480.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video/72/77/d7/dj.zkdzpzcb.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/85/7b/89857bbb-9790-8446-7391-00498c08cf77/mzaf_7704095605263543074.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/c3/56/fdc356f5-8824-4bff-af50-02ef5a988dba/8436574810189_Cover.jpg/400x400bb.jpg
 ---------------------------------------------
 [  9] Invencibles - Catarres
       Freq: 1.0 | Amp: 15
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6f/ec/34/6fec346b-501e-9e3e-119d-c8136416179a/mza_9676739716467739988.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/ed/bb/0eedbb7e-0cef-2817-e82a-21ed9bb0ca94/mzaf_5424104254666822289.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/17/ac/7b17acc4-342c-79b9-ff4a-fc19c097469d/199066178027.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 10] Agafant l'horitzó - Txarango
       Freq: 0.7 | Amp: 13
@@ -52,8 +52,8 @@
 ---------------------------------------------
 [ 11] In the Night - Stay Homas
       Freq: 0.9 | Amp: 14
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/cc/83/1dcc83b0-6b12-9df1-6d6e-bd45b51e34fb/mza_10368264011994743565.jpeg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/11/05/a011051c-7593-37cc-fae3-edc453b894be/mzaf_1403981318538771688.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/8e/50/4d8e50fc-d22c-eef3-d489-67a40627c6bb/24BMR0006043.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 12] Mussegu - The Tyets
       Freq: 1.2 | Amp: 16
@@ -63,13 +63,13 @@
 ---------------------------------------------
 [ 14] Supermercat - Lildami
       Freq: 1.0 | Amp: 14
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d9/a5/30/d9a53097-bd62-0fc8-dccf-9b3a9b608470/mza_4413596870373727689.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/99/c1/8e/99c18e52-9374-7093-e203-a6437e08f580/mzaf_14383071001834788902.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ff/04/8b/ff048bd4-9dc4-681a-7e21-b03508d83e41/8445162676069.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 15] Grup de pop - Da Souza
       Freq: 0.8 | Amp: 12
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video128/v4/bf/5a/88/bf5a884d-75f2-6ea7-6fb4-14a2b728e188/mzvf_762785983066540506.640x460.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/0b/13/cb/0b13cb30-febd-0998-964d-67ea500d0e44/pr_source.lsr/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/5a/e2/fd5ae2da-8f42-e7c4-ad7d-0bac8b9135b9/mzaf_16330227197722573656.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c6/ef/dd/c6efdd3a-2a09-42a1-d7ec-8698c53ec8bb/0.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 16] Petar-ho - Oques Grasses
       Freq: 1.4 | Amp: 19
@@ -78,7 +78,6 @@
 ---------------------------------------------
 [ 17] Milionària - Rosalía
       Freq: 1.2 | Amp: 17
-      URL: 
       ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/1e/7b/1b/1e7b1b3f-85c0-c203-88db-ec07763d9c93/mza_9058647886399264944.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 18] Tinc gana de tu - Lax'n'Busto
@@ -88,13 +87,13 @@
 ---------------------------------------------
 [ 19] Bon dia - Els Pets
       Freq: 0.5 | Amp: 11
-      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/68/20/9d/68209d1b-62e0-f687-c8be-59ff5a37bd84/mzaf_17617339159135218596.std.aac.p.m4a
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fc/7a/77/fc7a772c-b3a0-8d88-1bbc-35927b7edc76/9788726525816.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ef/e4/37/efe4370b-6d61-fedc-ab16-6b3179b0ef90/mzaf_6082648427936199885.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ac/d0/d2/acd0d241-d101-fc4c-f8c8-d2be95e8445a/mzi.psgaeqau.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 20] Vine a la festa - Els Catarres
       Freq: 1.5 | Amp: 20
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video122/v4/87/80/9a/87809ad0-4df9-71d9-6228-b3083eb757aa/mzvf_5058610308538535482.640x360.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/00/cf/b9/00cfb9ad-5bed-a898-b4ae-e22b2d22c8f2/pr_source.lsr/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c9/b3/16/c9b31679-dd26-70f9-ff0c-b12c19b604d2/mzaf_686282800460978517.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music/42/66/83/mzi.wdnhptow.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 21] Comptant els dies - Buhos
       Freq: 1.1 | Amp: 15
@@ -106,13 +105,13 @@
 ---------------------------------------------
 [ 23] S'ha acabat - Els Pets
       Freq: 0.4 | Amp: 10
-      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4f/bb/c9/4fbbc9d6-5164-9097-1668-dd7024b1239d/mzaf_18024738688326065519.std.aac.p.m4a
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/86/73/55/86735599-f078-0653-ea5a-26b9ce0072e4/rm_image.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/ae/40/d9ae40a2-a02a-c7d0-142d-df9a0d12247b/mzaf_14322404556682202949.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music/63/0a/41/mzi.ocbuclxe.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 24] Ho tenim tot - Joan Dausà
       Freq: 0.3 | Amp: 12
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/1c/41/de/1c41de2b-e3c5-4640-1f7a-1e56690f4dc3/mza_1199734298903823958.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/11/ae/6011ae6f-14bd-9804-5a14-948aa119f25d/mzaf_6646904226616817324.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/46/ad/bc46ad96-69b4-ccd3-12c5-c86896026836/199066691557.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 25] De l'1 al que vulguis - Els Amics de les Arts
       Freq: 0.8 | Amp: 14
@@ -121,61 +120,61 @@
 ---------------------------------------------
 [ 26] Quina nit - Sau
       Freq: 0.5 | Amp: 12
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video128/v4/79/f4/23/79f423f2-e365-82d7-7381-c1b0b28eb5c8/mzvf_1556657192169073.640x480.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video/v4/f3/33/48/f33348d0-484a-b52c-9616-4022a73bd913/mza_3590763558550305528.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7e/f7/1a/7ef71a68-d62e-0fb9-39a3-612f1b12916d/mzaf_12628420353391302977.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/af/2d/c0/af2dc0f6-cd79-9f06-98ef-512a50a1f13a/8425845000770.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 27] Camins - Sopa de Cabra
       Freq: 0.4 | Amp: 11
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video118/v4/b6/01/8d/b6018de8-e7a7-acd0-0454-f3fad16a2513/mzvf_6438603725842592021.640x350.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video3/v4/b8/d6/b0/b8d6b05a-0615-0483-b1af-d06a57463cc5/Tortilla_Soup_2001_SAMGoldFilms.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/99/70/f8997055-98b3-9708-b252-c33d430416d8/mzaf_1078890023597508018.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/2c/70/272c70f2-0b71-9a22-0d87-ece0e1221a11/8436000985672_Cover.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 28] La flama - Obrint Pas
       Freq: 1.6 | Amp: 22
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/f0/62/6f/f0626f18-dcde-59c6-afc7-b10a831323bb/mza_10792795638347930928.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/57/e0/50/57e05077-a6a5-3575-30a5-d857e23a55f7/mzaf_16117449954306776970.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music/c5/29/3c/mzi.aepyyytq.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 29] Esmorzars de solars - Antònia Font
       Freq: 0.7 | Amp: 13
 ---------------------------------------------
 [ 30] Alegria - Antònia Font
       Freq: 0.6 | Amp: 12
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/d5/61/bad561e8-e378-564c-7e0e-65be9d2664b2/mza_7044881172428063353.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/25/6c/b7/256cb72e-6ebc-0166-40b8-ba62735747b4/mzaf_16823001868603011458.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music/9f/1c/8f/mzi.qlmukmck.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 31] Bohemian Rhapsody - Queen
       Freq: 0.3 | Amp: 22
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video118/v4/95/06/71/95067148-3f34-1508-0448-bc9c9140b1f9/mzvf_5311692889997700010.640x356.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/5d/f3/b8/5df3b823-1071-4f09-252a-0080b95ed5ee/pr_source.lsr/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/11/52/8f1152a9-fd5f-0021-f546-b97579c22ec3/mzaf_3962258993076347789.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4d/08/2a/4d082a9e-7898-1aa1-a02f-339810058d9e/14DMGIM05632.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 32] Thunderstruck - AC/DC
       Freq: 1.9 | Amp: 25
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video117/v4/60/2d/20/602d2099-e3af-1162-cce0-3cfce0615f06/mzvf_3226585376413653844.640x478.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/83/2c/0d/832c0d78-12e2-316b-1842-43dbe571a60c/pr_source.lsr/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f3/45/64/f3456422-afe5-5218-0144-6a2dd6754a2b/mzaf_8906497323614731144.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/fc/c2/f8/fcc2f850-1d81-7440-c0a0-de7fcef1e911/dj.rrgizfic.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 33] Blinding Lights - The Weeknd
       Freq: 1.2 | Amp: 16
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/84/55/be/8455bec4-e714-7a9a-9f6c-b0837b6f57d9/mza_14110788518648817659.jpeg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/b4/8f/17b48f9a-0b93-6bb8-fe1d-3a16623c2cfb/mzaf_9560252727299052414.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a6/6e/bf/a66ebf79-5008-8948-b352-a790fc87446b/19UM1IM04638.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 34] Stayin' Alive - Bee Gees
       Freq: 0.8 | Amp: 14
-      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/4d/09/0d4d0953-da65-a38a-1cfb-df5a33b53e69/mzaf_17631653928095852490.std.aac.p.m4a
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/6f/ea/fb6fea5a-f45c-a149-e73b-34bf09a86aa6/9798855585568.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/b7/30/75b730e8-541d-980d-54d4-f111ae9aece8/mzaf_732787148297582194.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/45/db/1d/45db1dac-fe00-3681-b216-266deea6e4cc/17UM1IM26789.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 35] Billie Jean - Michael Jackson
       Freq: 1.0 | Amp: 15
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video112/v4/7d/92/1b/7d921b8a-269b-189d-3071-668528d612e0/mzvf_12178953627867855943.640x480.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/28/89/e2/2889e2a9-cdf4-1a27-3706-edd095090a16/840216825550_FatalAddictionMichaelJackson.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/bc/8a/dcbc8a3e-4ce1-c00d-cc02-eda2212053c7/mzaf_8347559338388601510.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 36] Despacito - Luis Fonsi
       Freq: 0.9 | Amp: 14
-      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/1c/38/66/1c3866d9-e2c0-f164-ff16-3af16663fc9d/mzaf_12664942054408526731.std.aac.p.m4a
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/36/cb/29/36cb29f6-f166-6714-1365-40f2c85bca71/9780593293447.d.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/8a/b4/a98ab479-5782-fe7b-57dc-a04be6c38462/mzaf_11605981746719020256.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/ef/f0/e2eff0bc-c51d-7de5-9280-6891ddcee71b/18UMGIM85289.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 37] Shape of You - Ed Sheeran
       Freq: 0.8 | Amp: 13
-      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c6/b7/6f/c6b76f97-49d8-dafe-4ed7-8784ff822ca1/mzaf_10730877437376388829.std.aac.p.m4a
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a9/d9/bd/a9d9bd1a-3e09-83fe-ac53-49f2b33ead5b/rm_image.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/41/10/73/41107369-a7b4-ecde-49fe-6eb8396ada49/mzaf_14716897793959485787.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/15/54/05/1554058b-97b5-834b-1cff-39a4fb6075d8/190295827939.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 38] Bad Guy - Billie Eilish
       Freq: 0.6 | Amp: 18
@@ -184,68 +183,72 @@
 ---------------------------------------------
 [ 39] Smells Like Teen Spirit - Nirvana
       Freq: 1.6 | Amp: 23
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/4f/2c/c8/4f2cc89c-ce65-a114-e2fa-2432d0bbc74f/mzvf_16225958939027699956.640x478.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/74/1f/ba/741fba7c-5b53-5d9e-87b4-bee0dc30cca7/LK_011499_eng-WW-artwork.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/53/1e/a6531efa-397c-eb73-ecab-9b2790c1471e/mzaf_16440344883389407474.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 40] Imagine - John Lennon
       Freq: 0.2 | Amp: 10
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video122/v4/19/83/42/198342d7-c9e4-cc93-4a9e-36982870061d/mzvf_8854482669613569021.640x480.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Music/6c/5e/dd/mzi.wdvovswm.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/4e/8c/7d4e8ced-a37b-fab9-c66a-f3b4d6f043cb/mzaf_1566428042492234227.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/21/e3/b0/21e3b048-c917-92c4-bd7d-ace44797b388/13UABIM52808.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 41] Back in Black - AC/DC
       Freq: 1.5 | Amp: 20
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video113/v4/6a/9e/83/6a9e83cd-9c1a-177f-d373-641afa3e20d1/mzvf_2923587768434194162.640x460.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/85/28/b5/8528b557-7af9-e351-dac8-2222310e11c5/2620155234923_.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b5/14/aa/b514aa08-4772-93db-c69f-420fbe0bb24c/mzaf_17779796508174317776.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1e/14/58/1e145814-281a-58e0-3ab1-145f5d1af421/886443673441.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 42] Hotel California - Eagles
       Freq: 0.5 | Amp: 15
-      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cd/0e/08/cd0e0858-9156-faa1-5af2-66af2355f4ae/mzaf_17524505106393381821.std.aac.p.m4a
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e5/2d/be/e52dbe69-0c6f-efc1-1631-49fc02a0bbbb/9781910264089_cover.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/1b/f0/a71bf07d-f498-05c9-2c8a-d12af7d019d8/mzaf_11402952498213508559.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/88/16/2c/88162c3d-46db-8321-61f3-3a47404cfe76/075596050920.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 43] Starman - David Bowie
       Freq: 0.7 | Amp: 14
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/78/5d/be/785dbe59-1fe3-cf29-0292-50e9ee944354/mzaf_5639770502612710333.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5f/fa/56/5ffa56c2-ea1f-7a17-6bad-192ff9b6476d/825646124206.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 44] Like a Rolling Stone - Bob Dylan
       Freq: 0.4 | Amp: 12
 ---------------------------------------------
 [ 45] Hey Jude - The Beatles
       Freq: 0.3 | Amp: 14
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/08/f5/3d08f5d7-1e0a-99d9-1085-d50ecc972bb9/mzaf_1689604474306790314.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a6/8b/65/a68b657c-cac6-68e6-3bde-b79d58fbc795/18UMGIM30762.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 46] Wonderwall - Oasis
       Freq: 0.6 | Amp: 13
 ---------------------------------------------
 [ 47] Clocks - Coldplay
       Freq: 0.8 | Amp: 15
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/1e/23/77/1e2377e3-f20d-282b-ed3b-cadf12234424/mza_14238187907893114275.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/9b/17/d29b173f-546a-606b-378f-8f3c333e81f1/mzaf_3952108508633208951.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/b4/2a/b9b42ad1-1e25-5096-da43-497a247e69a3/190295978051.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 48] Uptown Funk - Mark Ronson ft. Bruno Mars
       Freq: 1.3 | Amp: 18
 ---------------------------------------------
 [ 49] Rolling in the Deep - Adele
       Freq: 0.7 | Amp: 18
-      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/d4/d4/e1d4d4e5-92e7-206b-3275-33c7429eff8a/mzaf_1909778592081077974.std.aac.p.m4a
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/10/05/8f10053a-ef19-54d3-94dd-a831de7826e5/9781541515789_2.png/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9f/07/1d/9f071dc7-791c-c869-dfa2-06b25936a287/mzaf_11077490630806345321.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/ca/25/ebca2596-cd1e-b295-91a3-771c868d0a79/191404113868.png/400x400bb.jpg
 ---------------------------------------------
 [ 50] Lose Yourself - Eminem
       Freq: 1.2 | Amp: 17
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video118/v4/1a/df/54/1adf5413-4388-d2cb-d49a-99fbd5e0409b/mzvf_9031819337228909484.640x354.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/0f/df/3e/0fdf3ef0-b62e-15f3-40f6-bfad802b45a1/Epic_Zombiology.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/62/0a/a5/620aa56f-189e-708a-80f0-cebdada3872e/mzaf_7131619873177773332.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/08/23/fc/0823fcd9-cb44-695b-32bf-b3bf51d9f800/00606949351229.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 51] Hells Bells - AC/DC
       Freq: 1.4 | Amp: 21
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/8b/9f/0a/8b9f0a50-655a-bc52-4d42-85b9c1174554/mza_1951514015675539359.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3b/1d/6f/3b1d6fc6-fe3e-b0a0-ff8c-0e0d357097c5/mzaf_18386295871643717119.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1e/14/58/1e145814-281a-58e0-3ab1-145f5d1af421/886443673441.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 52] Sweet Child O' Mine - Guns N' Roses
       Freq: 1.3 | Amp: 20
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video117/v4/38/47/77/38477720-76c9-00b4-cfef-1b526975ccd9/mzvf_6626820279959118511.640x480.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video3/v4/75/a0/6b/75a06bc9-b5a7-7afd-6572-fab9ed199c0b/670211001060038_US.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/82/2d/a5822d67-2e65-fe95-511e-1f785d23e5cc/mzaf_8619467974951398014.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/4d/c4/a04dc484-03cc-02aa-fa82-5334fcb4bc16/18UMGIM24878.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 53] Livin' on a Prayer - Bon Jovi
       Freq: 1.2 | Amp: 18
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video118/v4/ba/64/5e/ba645e27-58c0-aa65-7c4e-d87dd96fdbc5/mzvf_9036483349363754570.640x480.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video/ff/06/ab/mzl.inkltzhc.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/6f/8b/eb6f8b43-aba2-3ad0-8f66-12c3b33f5d71/mzaf_7336219873708555871.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/a8/1e/5fa81eae-6514-1d56-b352-8e3b243c65ec/24UMGIM99102.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 54] Girls Just Want to Have Fun - Cyndi Lauper
       Freq: 1.1 | Amp: 15
@@ -254,17 +257,16 @@
 ---------------------------------------------
 [ 55] Take On Me - a-ha
       Freq: 1.4 | Amp: 16
-      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/f5/e6/11f5e62b-f708-276e-ccbf-50dd73635c10/mzaf_15997889523471502417.std.aac.p.m4a
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/20/c4/a520c47a-760c-69c4-6e02-28596a99d64d/9789178754083.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/03/4f/f2034f41-707f-7111-bc63-e5d3cf7f2240/mzaf_17215043934336702540.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music/c6/e1/c8/mzi.ixgzfcmc.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 56] Africa - Toto
       Freq: 0.7 | Amp: 14
-      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/8b/fc/d98bfc49-b860-46aa-491c-a807f115a249/mzaf_12843224367931540403.std.aac.p.m4a
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/1f/08/fa1f0806-eefc-9660-d358-7e97b504fbc4/rm_image.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/12/e5/ba/12e5ba45-05c1-7060-25a8-c9b718e7f6e8/mzaf_4488601364870711408.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/ce/d2/69ced240-07a7-2a04-bbab-2afbacf30809/074643772822.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 57] Eye of the Tiger - Survivor
       Freq: 1.0 | Amp: 16
-      URL: 
       ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/4c/ff/924cfffb-0f6f-da27-9de7-a13d7c9244e0/mza_6980043791880502071.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 58] Don't Stop Believin' - Journey
@@ -282,6 +284,8 @@
 ---------------------------------------------
 [ 61] Titanium - David Guetta
       Freq: 1.3 | Amp: 19
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/dd/8f/45dd8ffc-0164-1f70-c53d-bf91a1d80b1a/mzaf_3092057092144618662.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/99/b4/7b/99b47bd8-2b22-e1ef-2e60-c5147f27a861/dj.thrvmjqj.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 62] Happy - Pharrell Williams
       Freq: 1.2 | Amp: 15
@@ -290,6 +294,8 @@
 ---------------------------------------------
 [ 63] Flowers - Miley Cyrus
       Freq: 0.8 | Amp: 14
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/ac/2a/18ac2ab4-6842-b225-8e96-5db23db6e194/mzaf_6754866689544689369.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8c/67/ff/8c67ff91-31c3-3fef-1884-ce3ec89f3af4/196589946874.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 64] As It Was - Harry Styles
       Freq: 1.0 | Amp: 15
@@ -299,7 +305,6 @@
 ---------------------------------------------
 [ 66] Vampire - Olivia Rodrigo
       Freq: 1.1 | Amp: 17
-      URL: 
       ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/0e/20/81/0e208195-a085-a8f6-5c41-60abb9459f10/mza_1814419305670144371.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 67] Seven Nation Army - The White Stripes
@@ -310,14 +315,16 @@
 ---------------------------------------------
 [ 69] Believer - Imagine Dragons
       Freq: 1.3 | Amp: 20
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/9c/8d/7d9c8d77-dc2c-6ab5-540a-063016ea0ee2/mzaf_13607919425161609621.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/7a/b8/117ab805-6811-8929-18b9-0fad7baf0c25/17UMGIM98210.rgb.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 70] Heat Waves - Glass Animals
       Freq: 0.9 | Amp: 15
 ---------------------------------------------
 [ 71] Stay - The Kid LAROI & Justin Bieber
       Freq: 1.2 | Amp: 16
-      URL: 
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/f9/1b/06/f91b061f-812c-75c3-c088-1e430ace826b/mza_2819063180594780333.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/4a/84/d74a84d5-9afa-761e-b632-baab55c2a23b/mzaf_11865500880477235553.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/89/59/6a/89596ab9-fa3c-8d08-4d95-a6450fa2013c/886449400515.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 72] Drivers License - Olivia Rodrigo
       Freq: 0.5 | Amp: 14
@@ -327,8 +334,8 @@
 ---------------------------------------------
 [ 74] Dance Monkey - Tones and I
       Freq: 1.1 | Amp: 15
-      URL: https://video-ssl.itunes.apple.com/itunes-assets/Video125/v4/dd/16/af/dd16af94-feb2-65df-8f98-a611959e2835/mzvf_2621432941806143364.640x476.h264lc.U.p.m4v
-      ART: https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/62/73/97/627397b7-0d24-fe3b-b3a8-25cde23d0b6d/GRAV7263.jpg/400x400bb.jpg
+      URL: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/1a/32/431a3203-7e62-c7b1-0377-824aded16096/mzaf_7471896698419931094.plus.aac.p.m4a
+      ART: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/87/ed/42/87ed4279-d8d7-840f-90b5-2bffe34699ef/075679839237.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 75] Shallow - Lady Gaga & Bradley Cooper
       Freq: 0.4 | Amp: 16
@@ -361,7 +368,6 @@
 ---------------------------------------------
 [ 84] Pepas - Farruko
       Freq: 1.7 | Amp: 24
-      URL: 
       ART: https://is1-ssl.mzstatic.com/image/thumb/Podcasts62/v4/d2/91/50/d2915050-7ba1-8458-5f25-ed3b74dfe960/mza_6539227178424417642.jpg/400x400bb.jpg
 ---------------------------------------------
 [ 85] Provenza - Karol G
