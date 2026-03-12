@@ -6,15 +6,18 @@ import random
 
 app = Flask(__name__)
 
-RUTA_TXT = "dades/musica/cataleg_musical.txt"
+# Ruta absoluta al catàleg
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+RUTA_TXT = os.path.join(BASE_DIR, "dades/musica/cataleg_musical.txt")
 
 def carregar_cataleg():
     cataleg = []
-    if not os.path.exists(RUTA_TXT): return []
+    if not os.path.exists(RUTA_TXT):
+        print(f"Error: No s'ha trobat el fitxer a {RUTA_TXT}")
+        return []
     try:
         with open(RUTA_TXT, "r", encoding="utf-8") as f:
             contingut = f.read()
-            # Split per blocs de cançó
             blocs = contingut.split("---------------------------------------------")
             for bloc in blocs:
                 bloc = bloc.strip()
@@ -26,12 +29,13 @@ def carregar_cataleg():
                 match_art = re.search(r"ART:\s*(http\S+)", bloc)
                 
                 if match_nom and match_params:
-                    # Si no hi ha artwork, intentem posar una imatge genèrica de música
+                    id_song = int(match_nom.group(1))
+                    nom_complet = match_nom.group(2).strip()
                     artwork = match_art.group(1) if match_art else "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&h=400&fit=crop"
                     
                     cataleg.append({
-                        "id": int(match_nom.group(1)),
-                        "nom": match_nom.group(2).strip(),
+                        "id": id_song,
+                        "nom": nom_complet,
                         "freq": float(match_params.group(1)),
                         "amp": int(match_params.group(2)),
                         "url": match_url.group(1) if match_url else None,
@@ -52,7 +56,8 @@ def guarda_cataleg(c_list):
                 if c.get("url"): f.write(f"      URL: {c['url']}\n")
                 if c.get("art"): f.write(f"      ART: {c['art']}\n")
                 f.write("-" * 45 + "\n")
-    except: pass
+    except Exception as e:
+        print(f"Error guardant catàleg: {e}")
 
 @app.route('/')
 def index():
@@ -67,7 +72,7 @@ def search_songs():
     query = request.get_json().get('query', '')
     if not query: return jsonify({"status": "error", "message": "Query buida"})
     
-    itunes_url = f"https://itunes.apple.com/search?term={query}&entity=song&limit=6"
+    itunes_url = f"https://itunes.apple.com/search?term={query}&entity=song&limit=12"
     try:
         res = requests.get(itunes_url, timeout=10).json()
         results = res.get("results", [])
